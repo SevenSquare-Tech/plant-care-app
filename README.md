@@ -2,6 +2,8 @@
 
 <p align="center">A Flutter app for plant enthusiasts to explore, identify, and manage their plant collections.</p>
 
+[Here’s the Guide To Build a Plant Care App in Flutter.](https://www.sevensquaretech.com/build-plant-care-app-in-flutter-with-code-github/)
+
 ## Features
 
 ### Plant Exploration
